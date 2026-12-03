@@ -48,7 +48,7 @@ https://www.python.org/downloads/
 
 ### Step 2: Clone the Repository
 
-    git clone https://github.com/your-username/My-First-Gradio-Calculator.git
+    git clone https://github.com/sindhujak1721/Calculator.Gradio
 
 ### Step 3: Navigate to the Project Folder
 
